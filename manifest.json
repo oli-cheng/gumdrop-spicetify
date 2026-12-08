@@ -1,0 +1,18 @@
+{
+  "name": "Gumdrop Visualizer",
+  "description": "A GPU-accelerated, timeline-synchronized music visualizer for Spicetify",
+  "preview": "assets/preview.svg",
+  "readme": "README.md",
+  "authors": [
+    {
+      "name": "Oli Cheng",
+      "url": "https://olicheng.com/"
+    }
+  ],
+  "tags": [
+    "visualizer",
+    "audio",
+    "shader",
+    "fullscreen"
+  ]
+}
